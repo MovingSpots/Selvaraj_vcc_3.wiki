@@ -14,4 +14,4 @@ Shellpython main.py --skateboard --robot-ai --prevent-wormholes yesShow more lin
 See the License page here:
 
 [[License]]
-(Add this page in your wiki or link to the LICENSE file in the repo.)
+()
