@@ -1,1 +1,1 @@
-Copyright 2026 MovingSpots, All rights reserved.
+&copy; 2026 MovingSpots, All rights reserved.
